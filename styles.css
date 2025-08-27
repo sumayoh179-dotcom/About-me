@@ -1,0 +1,25 @@
+h1{
+    color: red;
+}
+.title{
+    color:blue
+}
+#hell{
+   color: rgb(27, 78, 100;)
+}
+.container{
+    background-color: aqua;
+    width: 200px;
+}
+
+.box{
+    background-color: red;
+ /* -padding:10px; */
+   padding-top:10px;
+   padding-left: 10px;
+   padding-right: 40px;
+   /* marging */
+   margin-top: 10px;
+
+
+}
